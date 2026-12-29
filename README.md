@@ -1,0 +1,1 @@
+# MachineSense-AI-Arduino-based-machine-monitoring-with-sensor-data-collection-and-AI-fault-detection.
